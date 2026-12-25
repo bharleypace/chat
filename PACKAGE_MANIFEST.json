@@ -1,6 +1,17 @@
 {
   "collection": "Wiley Dynamic Knowledge Graphs Historical Research",
   "source_file_count": 430,
-  "archive_batch_count": 24,
-  "note": "The archives are packaged in the ChatGPT working environment; binary transfer to this repository is still pending."
+  "logical_batch_count": 22,
+  "archive_part_count": 24,
+  "archive_groups": [
+    "01_Main_Wiley_Revision",
+    "02_Related_July_Predecessor",
+    "03_August_180_Study_Consolidation",
+    "04_PNG_Review_Images"
+  ],
+  "split_volume_batches": [
+    "02_Related_July_Predecessor_Batch_05",
+    "02_Related_July_Predecessor_Batch_10"
+  ],
+  "note": "The ZIP batches have been created and validated in the ChatGPT working environment. The binary archives themselves have NOT been uploaded to this repository because the available GitHub connection does not support binary or Git LFS uploads. The 430-file count reflects the source directories available during this packaging run and does not certify exhaustive recovery of every June-November 2026 chat artifact."
 }
